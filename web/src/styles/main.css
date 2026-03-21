@@ -1,0 +1,61 @@
+body {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-container {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.section-card {
+  border: 1px solid #E5E7EB !important;
+  transition: box-shadow 0.2s ease;
+}
+.section-card:hover {
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06) !important;
+}
+
+.step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #F38020;
+  color: #FFF;
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.mono {
+  font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', monospace;
+}
+
+.log-terminal {
+  background: #1E1E2E;
+  color: #CDD6F4;
+  font-family: 'Cascadia Code', 'Fira Code', monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  padding: 16px 20px;
+  border-radius: 12px;
+  max-height: 220px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+.log-terminal .log-ok   { color: #A6E3A1; }
+.log-terminal .log-fail { color: #F38BA8; }
+.log-terminal .log-skip { color: #F9E2AF; }
+.log-terminal .log-info { color: #89B4FA; }
+.log-terminal .log-bold { color: #CDD6F4; font-weight: 700; }
+
+.fade-enter-active, .fade-leave-active {
+  transition: opacity 0.15s ease;
+}
+.fade-enter-from, .fade-leave-to {
+  opacity: 0;
+}

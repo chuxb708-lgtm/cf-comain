@@ -1,0 +1,33 @@
+# 配置文件（含 API Key 等敏感信息）
+cf-config.json
+cf-history.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+build/
+dist/
+dist2/
+dist3/
+output/
+
+# Node
+web/node_modules/
+web/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 旧版 tkinter 工具（备份）
+cf-tool.py
+
+# 图标源文件
+app-icon.png
